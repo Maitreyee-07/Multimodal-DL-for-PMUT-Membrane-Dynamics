@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "acquisitions": [
+    {
+      "condition_id": "device1_session1_M1_1V_rep1",
+      "group_id": "device1_session1_M1_1V",
+      "mode": "M1",
+      "device_id": "device1",
+      "session_id": "session1",
+      "repetition_id": "1",
+      "voltage_v": 1.0,
+      "voltage_convention": "Vpp",
+      "drive_frequency_hz": 482510.0,
+      "preprocessing_version": "phase_v2",
+      "electrical_path": "../prepared/M1_1V_electrical.npz",
+      "phase_path": "../prepared/M1_1V_phase_h3_stride8.npz"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pmut-dhm"
+version = "0.1.0"
+description = "Electrical-to-DHM harmonic preprocessing and conditional latent diffusion"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.1",
+  "openpyxl>=3.1"
+]
+
+[project.optional-dependencies]
+model = ["torch>=2.2"]
+
+[project.scripts]
+pmut-dhm = "pmut_dhm.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pmut_dhm*"]

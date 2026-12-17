@@ -1,0 +1,52 @@
+{
+  "project_root": "../..",
+  "dhm_root": "Dataset/DHM/Dataset 1",
+  "samples_per_period": 64,
+  "repetitions": 3,
+  "device_id": "pmut_device_1",
+  "session_id": "dataset_1",
+  "voltage_convention": "unspecified",
+  "calibration_nm_per_rad": 63.17,
+  "calibration_status": "provisional_example_value_requires_per_acquisition_confirmation",
+  "modes": {
+    "M1": {
+      "frequency_hz": 482510.0,
+      "frequency_alias_verified": true,
+      "frequency_verification_note": "User confirmed 482.51 kHz from strobo.xml; original XML is not present in this checkout. Preserve folder aliases for traceability.",
+      "sweep_workbook": "Dataset/Electrical_Dataset/Dataset_2_Processed/460K TO 500K_Combined.xlsx",
+      "fixed_workbook": "Dataset/Electrical_Dataset/Dataset_3_Processed/Resonant Freq 1 - 482.51 kHz_Combined.xlsx",
+      "sweep_half_window_hz": 17490.0,
+      "sweep_window_note": "465020..500000 Hz: symmetric about 482510 Hz and within the measured 460000..500000 Hz coverage for all ten voltages."
+    },
+    "M2": {
+      "frequency_hz": 1006520.0,
+      "frequency_verification_note": "Frequency taken from the matched fixed-resonance electrical workbook; confirm against DHM acquisition metadata when available.",
+      "sweep_workbook": "Dataset/Electrical_Dataset/Dataset_2_Processed/980K TO 1050K_Combined.xlsx",
+      "fixed_workbook": "Dataset/Electrical_Dataset/Dataset_3_Processed/Resonant Freq 2 - 1.00652 MHz_Combined.xlsx",
+      "sweep_half_window_hz": 26520.0,
+      "sweep_window_note": "980000..1033040 Hz: widest symmetric window about 1006520 Hz within measured coverage."
+    },
+    "M3": {
+      "frequency_hz": 1842600.0,
+      "sweep_workbook": "Dataset/Electrical_Dataset/Dataset_2_Processed/1800K TO 1940K_Combined.xlsx",
+      "fixed_workbook": "Dataset/Electrical_Dataset/Dataset_3_Processed/Resonant Freq 3 - 1.8462 MHz_Combined.xlsx",
+      "sweep_half_window_hz": 35000.0,
+      "note": "The fixed-resonance workbook says 1.8462 MHz while the DHM lecture says 1.8426 MHz; verify from instrument metadata."
+    },
+    "M4": {
+      "frequency_hz": 1881700.0,
+      "frequency_verification_note": "Frequency taken from the matched fixed-resonance electrical workbook; confirm against DHM acquisition metadata when available.",
+      "sweep_workbook": "Dataset/Electrical_Dataset/Dataset_2_Processed/1800K TO 1940K_Combined.xlsx",
+      "fixed_workbook": "Dataset/Electrical_Dataset/Dataset_3_Processed/Resonant Freq 4 - 1.8817 MHz_Combined.xlsx",
+      "sweep_half_window_hz": 35000.0
+    },
+    "M5": {
+      "frequency_hz": 2282700.0,
+      "frequency_verification_note": "Frequency taken from the matched fixed-resonance electrical workbook; confirm against DHM acquisition metadata when available.",
+      "sweep_workbook": "Dataset/Electrical_Dataset/Dataset_2_Processed/2280K TO 2292K_Combined.xlsx",
+      "fixed_workbook": "Dataset/Electrical_Dataset/Dataset_3_Processed/Resonant Freq 5 - 2.2827 MHz_Combined.xlsx",
+      "sweep_half_window_hz": 2700.0,
+      "sweep_window_note": "2280000..2285400 Hz: widest symmetric window about 2282700 Hz within measured coverage."
+    }
+  }
+}
